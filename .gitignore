@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/chatWithAI/.vs
+/chatWithAI/chatWithAI/bin/Debug/net9.0
+/chatWithAI/chatWithAI/obj
