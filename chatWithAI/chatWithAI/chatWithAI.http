@@ -1,0 +1,6 @@
+@chatWithAI_HostAddress = http://localhost:5094
+
+GET {{chatWithAI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
